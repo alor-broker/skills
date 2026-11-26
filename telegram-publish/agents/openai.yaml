@@ -1,0 +1,6 @@
+interface:
+  display_name: "Telegram Publisher"
+  short_description: "Publish a text post to your Telegram channel"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "Publish a test post to my configured Telegram channel."

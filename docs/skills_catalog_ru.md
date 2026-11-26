@@ -1,6 +1,6 @@
 # Каталог навыков
 
-Все 23 навыка используют общее оформление: собственный значок SVG, видимое название, краткое описание и начальный запрос. Идентификаторы и инструкции сохраняются в `SKILL.md`.
+Все 24 навыка используют общее оформление: собственный значок SVG, видимое название, краткое описание и начальный запрос. Идентификаторы и инструкции сохраняются в `SKILL.md`.
 
 [Требования к маркетплейсам](marketplace_requirements_ru.md) · [Обзор репозитория](../README.md)
 
@@ -8,6 +8,7 @@
 | --- | --- | --- | --- |
 | <img src="../birthday-lyrics/assets/icon.svg" alt="" width="40" height="40"> | [Лиричные песни ко дню рождения](../birthday-lyrics/SKILL.md) | Личные поздравления с сильным припевом и теплом | `birthday-lyrics` |
 | <img src="../blog/assets/icon.svg" alt="" width="40" height="40"> | [Публикации в блоге](../blog/SKILL.md) | Статьи, изображения и видео для WordPress | `blog` |
+| <img src="../telegram-publish/assets/icon.svg" alt="" width="40" height="40"> | [Публикации в Telegram](../telegram-publish/SKILL.md) | Один текстовый пост в открытый или закрытый канал | `telegram-publish` |
 | <img src="../entrez-search/assets/icon.svg" alt="" width="40" height="40"> | [PubMed и Entrez](../entrez-search/SKILL.md) | Научные публикации и записи в базах NCBI | `entrez-search` |
 | <img src="../fda-database/assets/icon.svg" alt="" width="40" height="40"> | [Данные FDA](../fda-database/SKILL.md) | Инструкции, отзывы и сведения о лекарствах FDA | `fda-database` |
 | <img src="../github/assets/icon.svg" alt="" width="40" height="40"> | [GitHub](../github/SKILL.md) | Задачи, запросы на слияние и проверки GitHub | `github` |
