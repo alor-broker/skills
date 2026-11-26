@@ -36,13 +36,13 @@ def destination(config):
         bot = settings.get("botUsername", "").strip().removeprefix("@")
     except (OSError, ValueError, TypeError, AttributeError, KeyError):
         raise PublishError("Set channelUrl in this skill's configuration.") from None
-    private = re.fullmatch(r"https://t\.me/c/([1-9][0-9]{0,12})/[1-9][0-9]*", url)
+    private = re.fullmatch(r"https://t\.me/c/([1-9][0-9]{0,12})(?:/[1-9][0-9]*)?", url)
     if private:
         return -1_000_000_000_000 - int(private[1]), bot
     public = re.fullmatch(r"https://t\.me/([A-Za-z][A-Za-z0-9_]{2,31})(?:/[1-9][0-9]*)?", url)
     if public:
         return "@" + public[1], bot
-    raise PublishError("Use a channel URL or Copy Post Link inside a private channel (https://t.me/c/…/…).")
+    raise PublishError("Use a public channel URL, https://t.me/c/<channel-id>, or a copied channel post link.")
 
 
 def api_call(token, method, payload):

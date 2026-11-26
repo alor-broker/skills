@@ -16,6 +16,6 @@ The helper reads this skill’s saved destination and receives its declared cred
 
 ## One-time setup
 
-Set **channelUrl** to a public channel URL or copy a post link inside a private channel (`https://t.me/c/…/…`). A channel creation or photo update service message with “Copy Post Link” works for an empty channel. **botUsername** is optional and verifies the identity of the bot. Bind **TELEGRAM_PUBLISH_TOKEN** through Veles skill secrets to a bot that can publish in this channel. Keep the token out of chat and shell commands.
+Set **channelUrl** to a public channel URL or `https://t.me/c/<channel-id>` for a private channel. A copied post link also works. The publisher uses only the channel ID. **botUsername** is optional and verifies the identity of the bot. Bind **TELEGRAM_PUBLISH_TOKEN** through Veles skill secrets to a bot that can publish in this channel. Keep the token out of chat and shell commands.
 
 The usual and portable workspace layouts resolve automatically from the installed skill directory. For a custom workspace/configuration pair, pass the known active configuration path with `--config`. Never search for a different configuration. When configured, Veles preloads this manifest and grants its credential for the scoped invocation.
