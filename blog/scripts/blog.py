@@ -284,7 +284,7 @@ def main(argv: list[str] | None = None) -> int:
     create = commands.add_parser("create", help="Preview locally, or create a draft/published post with --execute.")
     create.add_argument("--payload", type=Path, required=True)
     create.add_argument("--execute", action="store_true")
-    create.add_argument("--confirmed", action="store_true", help="User confirmed the complete final post after preview.")
+    create.add_argument("--confirmed", action="store_true", help="The user authorized publication of this post.")
     upload = commands.add_parser("upload", help="Validate locally, or upload with --execute.")
     upload.add_argument("--file", type=Path, required=True)
     upload.add_argument("--title")
@@ -293,7 +293,7 @@ def main(argv: list[str] | None = None) -> int:
     get = commands.add_parser("get", help="Read an existing post by ID.")
     get.add_argument("--post-id", type=positive_id, required=True)
     commands.add_parser("check-auth", help="Verify API access without creating posts or media.")
-    publish = commands.add_parser("publish", help="Read a draft, or publish it after user confirmation.")
+    publish = commands.add_parser("publish", help="Read a draft, or publish it when publication is requested.")
     publish.add_argument("--post-id", type=positive_id, required=True)
     publish.add_argument("--execute", action="store_true")
     publish.add_argument("--confirmed", action="store_true")
@@ -304,7 +304,7 @@ def main(argv: list[str] | None = None) -> int:
         if args.command == "create":
             payload = load_payload(args.payload, author_app=author_app)
             if args.execute and payload["status"] == "publish" and not args.confirmed:
-                raise BlogError("Show the complete post and obtain user confirmation before --execute --confirmed.")
+                raise BlogError("Use --confirmed when the user has authorized publication.")
             result = request(api_base, "POST", "/posts", username=username, json=payload) if args.execute else {
                 "preview": True, "blog": blog_url, "destination": api_base + "/posts", "username": username, "payload": payload,
             }
@@ -328,7 +328,7 @@ def main(argv: list[str] | None = None) -> int:
             })
         elif args.command == "publish":
             if args.execute and not args.confirmed:
-                raise BlogError("Show the complete draft and media, then obtain user confirmation before --execute --confirmed.")
+                raise BlogError("Use --confirmed when the user has authorized publication.")
             post = request(api_base, "GET", f"/posts/{args.post_id}", username=username,
                            params={} if author_app else {"context": "edit"})
             if not isinstance(post, dict) or post.get("id") != args.post_id:

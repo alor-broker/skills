@@ -121,7 +121,7 @@ def poll(api_base: str, username: str, job_id: str, post_id: int, wait_seconds: 
                         and job_id in str(video.get("url", ""))):
                     return {"status": "completed", "job_id": job_id, "post_id": post_id,
                             "post_status": post.get("status"), "video": video,
-                            "next": "Read the complete draft, show it with the video, and obtain publication confirmation."}
+                            "next": "Check the draft and attached video. Publish if requested, or return the draft for review."}
             return {"status": "attachment_unverified", "job_id": job_id, "post_id": post_id,
                     "next": "Do not publish yet. Check the same job/post again; do not upload another copy."}
         if status == "failed":
