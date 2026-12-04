@@ -1,0 +1,7 @@
+interface:
+  display_name: "MOEX Docs Hub"
+  short_description: "Поиск и чтение технической документации Московской биржи"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#A32135"
+  default_prompt: "Используй $moex-docs, чтобы найти спецификацию SIMBA для срочного рынка и дать ссылку на раздел с определениями."

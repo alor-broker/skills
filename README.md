@@ -4,7 +4,7 @@
 
 ## Каталог и формат
 
-- [Все 24 навыка со значками и описаниями](docs/skills_catalog_ru.md).
+- [Все 25 навыков со значками и описаниями](docs/skills_catalog_ru.md).
 - [Требования к маркетплейсам и формату пакетов](docs/marketplace_requirements_ru.md).
 
 Оформление каждого навыка находится в `agents/openai.yaml`, значок — в `assets/icon.svg`.

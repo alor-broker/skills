@@ -1,6 +1,6 @@
 # Каталог навыков
 
-Все 24 навыка используют общее оформление: собственный значок SVG, видимое название, краткое описание и начальный запрос. Идентификаторы и инструкции сохраняются в `SKILL.md`.
+Все 25 навыков используют общее оформление: собственный значок SVG, видимое название, краткое описание и начальный запрос. Идентификаторы и инструкции сохраняются в `SKILL.md`.
 
 [Требования к маркетплейсам](marketplace_requirements_ru.md) · [Обзор репозитория](../README.md)
 
@@ -19,6 +19,7 @@
 | <img src="../medical-symptom-navigation/assets/icon.svg" alt="" width="40" height="40"> | [Навигация по симптомам](../medical-symptom-navigation/SKILL.md) | История симптомов и оценка срочности обращения | `medical-symptom-navigation` |
 | <img src="../medical-visit-preparation/assets/icon.svg" alt="" width="40" height="40"> | [Подготовка к приёму](../medical-visit-preparation/SKILL.md) | Краткая история и вопросы для встречи с врачом | `medical-visit-preparation` |
 | <img src="../medication-reconciliation/assets/icon.svg" alt="" width="40" height="40"> | [Сверка лекарств](../medication-reconciliation/SKILL.md) | Лекарства, добавки, аллергии и расхождения в списках | `medication-reconciliation` |
+| <img src="../moex-docs/assets/icon.svg" alt="" width="40" height="40"> | [MOEX Docs Hub](../moex-docs/SKILL.md) | Спецификации протоколов, подключения и релизы Московской биржи | `moex-docs` |
 | <img src="../npf-alm-liquidity-scenarios/assets/icon.svg" alt="" width="40" height="40"> | [Активы и обязательства НПФ](../npf-alm-liquidity-scenarios/SKILL.md) | Денежные потоки, ликвидность и согласование сроков | `npf-alm-liquidity-scenarios` |
 | <img src="../npf-asset-management-legal-review/assets/icon.svg" alt="" width="40" height="40"> | [Правовые вопросы УК и НПФ](../npf-asset-management-legal-review/SKILL.md) | Нормы, источники и правовые риски управления активами | `npf-asset-management-legal-review` |
 | <img src="../npf-investment-risk-stress-testing/assets/icon.svg" alt="" width="40" height="40"> | [Инвестиционные риски НПФ](../npf-investment-risk-stress-testing/SKILL.md) | Факторы риска и стресс-сценарии для инвестиций | `npf-investment-risk-stress-testing` |
