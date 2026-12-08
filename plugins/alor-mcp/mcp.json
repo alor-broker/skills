@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "alor": {
+      "type": "streamable-http",
+      "url": "https://api.alor.ru/mcp",
+      "extensions": {
+        "ru.alor.veles": {
+          "version": 1,
+          "inputs": {
+            "headers": {
+              "Authorization": {
+                "type": "string",
+                "title": "Токен доступа АЛОР в формате Bearer <access_token>",
+                "required": true,
+                "secret": true
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,11 +1,12 @@
 # Каталог навыков
 
-Все 25 навыков используют общее оформление: собственный значок SVG, видимое название, краткое описание и начальный запрос. Идентификаторы и инструкции сохраняются в `SKILL.md`.
+Все 26 навыков используют общее оформление: собственный значок SVG, видимое название, краткое описание и начальный запрос. Идентификаторы и инструкции сохраняются в `SKILL.md`.
 
 [Требования к маркетплейсам](marketplace_requirements_ru.md) · [Обзор репозитория](../README.md)
 
 | Значок | Навык | Назначение | Идентификатор |
 | --- | --- | --- | --- |
+| <img src="../alor-broker/assets/icon.svg" alt="" width="40" height="40"> | [АЛОР Брокер](../alor-broker/SKILL.md) | Работа с инструментами [подключения alor-mcp](../plugins/alor-mcp/mcp.json) | `alor-broker` |
 | <img src="../birthday-lyrics/assets/icon.svg" alt="" width="40" height="40"> | [Лиричные песни ко дню рождения](../birthday-lyrics/SKILL.md) | Личные поздравления с сильным припевом и теплом | `birthday-lyrics` |
 | <img src="../blog/assets/icon.svg" alt="" width="40" height="40"> | [Публикации в блоге](../blog/SKILL.md) | Статьи, изображения и видео для WordPress | `blog` |
 | <img src="../telegram-publish/assets/icon.svg" alt="" width="40" height="40"> | [Публикации в Telegram](../telegram-publish/SKILL.md) | Один текстовый пост в открытый или закрытый канал | `telegram-publish` |

@@ -4,7 +4,8 @@
 
 ## Каталог и формат
 
-- [Все 25 навыков со значками и описаниями](docs/skills_catalog_ru.md).
+- [Все 26 навыков со значками и описаниями](docs/skills_catalog_ru.md).
+- [Плагин подключения АЛОР Брокера](plugins/alor-mcp/mcp.json) и [навык для работы с ним](alor-broker/SKILL.md). Для подключения установите в Nerve плагин `alor-mcp` и введите действующий токен доступа в формате `Bearer <access_token>`.
 - [Требования к маркетплейсам и формату пакетов](docs/marketplace_requirements_ru.md).
 
 Оформление каждого навыка находится в `agents/openai.yaml`, значок — в `assets/icon.svg`.

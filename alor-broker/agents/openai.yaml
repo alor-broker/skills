@@ -1,0 +1,14 @@
+interface:
+  display_name: "АЛОР Брокер"
+  short_description: "Запросы к АЛОР Брокеру через подключённый MCP"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#087E78"
+  default_prompt: "Используй $alor-broker и покажи, какие инструменты доступны в моём подключении АЛОР."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "alor"
+      description: "Сервер MCP АЛОР Брокера"
+      transport: "streamable_http"
+      url: "https://api.alor.ru/mcp"

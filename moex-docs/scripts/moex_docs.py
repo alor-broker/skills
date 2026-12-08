@@ -3,6 +3,7 @@
 import argparse
 import gzip
 import json
+import os
 import re
 import ssl
 import sys
@@ -230,16 +231,16 @@ def main():
     commands = parser.add_subparsers(dest="command", required=True)
     listing = commands.add_parser("list", help="Find document paths in the complete sitemap")
     listing.add_argument("query", nargs="?", default="")
+    listing.add_argument("--limit", type=int, help="Maximum URLs to return (default: all matches)")
     finding = commands.add_parser("search", help="Search titles, paths and indexed section text")
     finding.add_argument("query")
     finding.add_argument("--scope", default="general", help=", ".join(INDEX_TAGS) + ", or a document URL")
-    for command in (listing, finding):
-        command.add_argument("--limit", type=int, default=10)
+    finding.add_argument("--limit", type=int, default=10, help="Maximum results to return (default: 10)")
     get = commands.add_parser("get", help="Read a document or its linked section")
     get.add_argument("url")
     get.add_argument("--output", type=Path, help="Save the document as UTF-8 text")
     args = parser.parse_args()
-    if getattr(args, "limit", 1) < 1:
+    if getattr(args, "limit", None) is not None and args.limit < 1:
         parser.error("--limit must be positive")
     context = ssl.create_default_context()
     context.load_verify_locations(cafile=str(ROOT_CA))
@@ -248,12 +249,18 @@ def main():
         result = get_document(opener, args.url)
         if args.output:
             args.output.write_text(result, encoding="utf-8")
-        else:
-            sys.stdout.write(result)
+            return
     else:
         result = (search(opener, args.scope, args.query, args.limit) if args.command == "search"
                   else list_routes(opener, args.query, args.limit))
-        print(json.dumps(result, ensure_ascii=False, indent=2))
+        result = json.dumps(result, ensure_ascii=False, indent=2) + "\n"
+    try:
+        sys.stdout.write(result)
+        sys.stdout.flush()
+    except BrokenPipeError:
+        # A reader such as head has finished. Route any shutdown flush to the null device.
+        with open(os.devnull, "wb") as sink:
+            os.dup2(sink.fileno(), sys.stdout.fileno())
 
 
 if __name__ == "__main__":
