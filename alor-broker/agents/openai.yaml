@@ -5,10 +5,3 @@ interface:
   icon_large: "./assets/icon.svg"
   brand_color: "#087E78"
   default_prompt: "Используй $alor-broker и покажи, какие инструменты доступны в моём подключении АЛОР."
-dependencies:
-  tools:
-    - type: "mcp"
-      value: "alor"
-      description: "Сервер MCP АЛОР Брокера"
-      transport: "streamable_http"
-      url: "https://api.alor.ru/mcp"

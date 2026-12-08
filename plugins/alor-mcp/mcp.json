@@ -3,7 +3,8 @@
   "mcpServers": {
     "alor": {
       "type": "streamable-http",
-      "url": "https://api.alor.ru/mcp",
+      "url": "https://api.alor.ru/mcp/",
+      "auth": "bearer",
       "extensions": {
         "ru.alor.veles": {
           "version": 1,
@@ -11,7 +12,7 @@
             "headers": {
               "Authorization": {
                 "type": "string",
-                "title": "Токен доступа АЛОР в формате Bearer <access_token>",
+                "title": "ALOR_MCP_TOKEN",
                 "required": true,
                 "secret": true
               }

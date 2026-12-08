@@ -6,7 +6,7 @@
 
 | Значок | Навык | Назначение | Идентификатор |
 | --- | --- | --- | --- |
-| <img src="../alor-broker/assets/icon.svg" alt="" width="40" height="40"> | [АЛОР Брокер](../alor-broker/SKILL.md) | Работа с инструментами [подключения alor-mcp](../plugins/alor-mcp/mcp.json) | `alor-broker` |
+| <img src="../alor-broker/assets/icon.svg" alt="" width="40" height="40"> | [АЛОР Брокер](../alor-broker/SKILL.md) | Работа с инструментами [плагина alor-mcp](../plugins/alor-mcp/mcp.json) через шлюз Велеса | `alor-broker` |
 | <img src="../birthday-lyrics/assets/icon.svg" alt="" width="40" height="40"> | [Лиричные песни ко дню рождения](../birthday-lyrics/SKILL.md) | Личные поздравления с сильным припевом и теплом | `birthday-lyrics` |
 | <img src="../blog/assets/icon.svg" alt="" width="40" height="40"> | [Публикации в блоге](../blog/SKILL.md) | Статьи, изображения и видео для WordPress | `blog` |
 | <img src="../telegram-publish/assets/icon.svg" alt="" width="40" height="40"> | [Публикации в Telegram](../telegram-publish/SKILL.md) | Один текстовый пост в открытый или закрытый канал | `telegram-publish` |
